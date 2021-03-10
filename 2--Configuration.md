@@ -6,14 +6,14 @@
 
 # Using config.php
 | Command | Description |
-| --- | --- |
+| :--- | :--- |
 | `php config.php config.json list` | List the configured options |
 | `php config.php config.json replace 'key_name' 'new_value'` | Change any option (note the usage of the single quotes!) |
 | `php config.php add 'key_name' 'new_value'` | Add options with  (note the usage of the single quotes!) |
 
 # Configurable options in config.json
 | Options | Description |
-| --- | --- |
+| :--- | :--- |
 | **"script_baseurl"** | Should point to the URL of your directory where MailGraph is installed (ie. "https://mydomain.com/"). Note the ending '/'! |
 | **"zabbix_user"** and **zabbix_user_pwd** | Must be a Zabbix SuperAdmin user/password you need to have/create to login to Zabbix (this is for grabbing the images via the regular Zabbix routines). |
 | **"zabbix_user_api"** and **zabbix_user_pwd** | Must also be a Zabbix SuperAdmin user/password you need to have/create to login to the Zabbix API (this is for grabbing the information of the event via the Zabbix API). |
@@ -32,7 +32,7 @@
 - Configure some of the macros associated
 
 | Macro | Description |
-| --- | --- |
+| :--- | :--- |
 | **"baseURL"** | Must contain your Zabbix URL (ie. "https://mydomain.com/zabbix/"). Note the ending '/'! |
 | **"graphWidth"** and **"GraphHeight"** | To size the graph to your convenience (defaults to 450,120). |
 | **"showLegend"** | You can switch the graph legend on or off (1=on, 0=off). |
