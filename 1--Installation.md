@@ -1,7 +1,7 @@
-# Installation pre-requisites
-The suggested installation path of this script is on the same host where Zabbix lives but outside the actual Zabbix directory, although it is possible to run the script entirely somewhere else (the code is webhook based, picking up information from Zabbix is via the front-end login and API).
+# Pre-requisites
+The suggested installation path of the script, config and templates is on the same host where Zabbix lives but outside the actual Zabbix directory, although it is possible to run the script entirely somewhere else (the code is webhook based, picking up information from Zabbix is via the front-end login and API).
 
-I've tested my code with Zabbix on Linux with local Postfix. Not sure if it can/will run in any Zabbix versions under 5 or on other environments as I have no facilities nor time available to test on any lower versions.
+This code has been tested with Zabbix 5 on Linux with a local Postfix. Not sure if it can/will run in any Zabbix versions under 5 or on other environments as I have no facilities nor time available to test on any lower versions or other platforms. Do note that the coding provisioned is as agnostic to the platform as possible.
 
 # I'm assuming
 - That you have Composer, CURL and PHP installed
@@ -9,7 +9,7 @@ I've tested my code with Zabbix on Linux with local Postfix. Not sure if it can/
 - You know how to configure and secure a webserver/virtual host (Apache, NGINX, etc.)
 - That you are familiar with Zabbix 5.x (specifically for setting up "Actions")
 
-This code has been tested with the following software versions:
+The code has been tested with the following software versions:
 - Zabbix 5.0.5
 - PHP v7.4.6
 - Swiftmailer v6.2.5
@@ -19,12 +19,20 @@ This code has been tested with the following software versions:
 # Prepare the installation
 - Download or clone this repository
 - Pick a directory within a (virtual) host of your webserver
-- Create the directories "config", "images", "log", "templates" and "tmp" inside this directory
-- Copy .htaccess to the main directory _(if not using Apache make sure your webserver denies http access to /config!)_
-- Copy mailGraph.php to the main directory
-- Install SwiftMailer: `composer require swiftmailer/swiftmailer`
-- Install TWIG: `composer require twig/twig`
-- Copy config/config.php to your /config directory
-- Copy config/config.json.template to your /config/ directory and rename to "config.json" (we will configure in the next step). Use config.json.template.multigraph if you would like to add multiple periods of the same graph to the message
-- Copy templates/html.template and templates/plain.template to your templates directory
-- Copy mailGraph.xml to a location where you can upload the Media Type to Zabbix (we will load into / configure in Zabbix in the next steps)
+- Create the directories
+  - `config`
+  - `images`
+  - `log`
+  - `templates`
+  - `tmp`
+- Copy `.htaccess` to the main directory _(if not using Apache make sure your webserver denies http access to /config!)_
+- Copy `mailGraph.php` to the main directory
+- Install SwiftMailer
+  - `composer require swiftmailer/swiftmailer`
+- Install TWIG:
+  - `composer require twig/twig`
+- Copy `config/config.php` to your `/config` directory
+- Copy `config/config.json.template` to your `/config` directory and rename to `config.json` (we will configure in the next step).
+  - Use config.json.template.multigraph if you would like to add multiple periods of the same graph to the message!
+- Copy `templates/html.template` and `templates/plain.template` to your `/templates` directory
+- Copy `mailGraph.xml` to a location where you can upload the Media Type definition to Zabbix (we will load into / configure in Zabbix in the next steps under [[2- Configuration]])
