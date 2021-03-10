@@ -1,0 +1,14 @@
+#Trigger Tags
+Each Trigger can have it's own specific settings which can configured through Tags (note that such settings will override any other settings from config.php and/or Zabbix macros):
+
+| Tag | Description |
+| --- | --- |
+| **"mailGraph.period"** | To set a specific graph period for this particular Trigger like "4h" for 4 hours (Zabbix format). |
+| **"mailGraph.period_header"** | To set a specific graph period header for this particular Trigger like "Last 4 hours". |
+| **"mailGraph.periods"** | To set a specific set of graph periods for this particular Trigger like "10m,4h,12h,7d" (maximum of 4 allowed). |
+| **"mailGraph.periods_headers"** To set a specific set of graph period headers for this particular Trigger like "Last 10 minutes,Last 4 hours,Last 12 hours,Last 7 days". |
+| **"mailGraph.graph"** | To set a specific graph to be embedded for this particular Trigger. |
+| **"mailGraph.showLegend"** | To set a specific graph to show or hide for this particular Trigger. |
+| **"mailGraph.graphHeight"** | To set a specific graph height for this particular Trigger. |
+| **"mailGraph.graphWidth"** | To set a specific graph width for this particular Trigger. |
+| **"mailGraph.debug"** | To enable the attachment of the log file of MailGraph processing for this particular Trigger to each mail message. |
