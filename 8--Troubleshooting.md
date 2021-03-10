@@ -1,4 +1,3 @@
-#Troubleshooting
 In general if something goes wrong (no output), use the following sequence to identify where the error has occured (and raise an issue in this repository so I can take a look at it):
 1. Goto Zabbix => Reports => Action Log and search for events with Status "Failed"
 2. Note the itemId, triggerId and eventId from this event for testing the Media Type manually
