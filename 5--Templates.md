@@ -1,5 +1,6 @@
-# Template adjustments
-MailGraph uses TWIG as the template processor, where the following macros are available for your convenience. Feel free to adjust the html.template and plain.template files as you see fit for your situation!
+MailGraph uses TWIG as the template processor, where the following macros are available for your convenience in combination with the flexibility of in-template functions (like "if" statements).
+
+Feel free to adjust the html.template and plain.template files as you see fit for your situation!
 
 Values available:
 
