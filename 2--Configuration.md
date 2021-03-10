@@ -1,4 +1,4 @@
-# MailGraph Configuration
+# MailGraph
 - Goto your /config directory you've created in the Installation step.
 - Two ways to configure the config.json file:
   * with **config.php** or
