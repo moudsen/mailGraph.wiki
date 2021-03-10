@@ -5,7 +5,7 @@ Feel free to adjust the html.template and plain.template files as you see fit fo
 Values available:
 
 | TWIG macro | Description |
-| --- | --- |
+| :--- | :--- |
 | {{ baseURL }} | Base url of the Zabbix system (use for references to API and login) |
 | {{ TRIGGER_ID }} | Id of the applicable trigger |
 | {{ TRIGGER_DESCRIPTION }} | Raw trigger description (note: macros are not parsed!) |
