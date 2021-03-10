@@ -1,5 +1,4 @@
-#Trigger Tags
-Each Trigger can have it's own specific settings which can configured through Tags (note that such settings will override any other settings from config.php and/or Zabbix macros):
+Each Zabbix Trigger can have it's own specific settings which can configured through Tags (note that such settings will override any other settings from config.php and/or Zabbix macros):
 
 | Tag | Description |
 | --- | --- |
