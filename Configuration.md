@@ -1,0 +1,43 @@
+# MailGraph Configuration
+- Goto your /config directory you've created in the Installation step.
+- Two ways to configure the config.json file:
+  * with **config.php** or
+  * with your favorite text editor (note that you must have knowledge of JSON format to use this option!)
+
+# Using config.php
+| Command | Description |
+| --- | --- |
+| `php config.php config.json list` | List the configured options |
+| `php config.php config.json replace 'key_name' 'new_value'` | Change any option (note the usage of the single quotes!) |
+| `php config.php add 'key_name' 'new_value'` | Add options with  (note the usage of the single quotes!) |
+
+# Configurable options in config.json
+| Options | Description |
+| --- | --- |
+| **"script_baseurl"** | Should point to the URL of your directory where MailGraph is installed (ie. "https://mydomain.com/"). Note the ending '/'! |
+| **"zabbix_user"** and **zabbix_user_pwd** | Must be a Zabbix SuperAdmin user/password you need to have/create to login to Zabbix (this is for grabbing the images via the regular Zabbix routines). |
+| **"zabbix_user_api"** and **zabbix_user_pwd** | Must also be a Zabbix SuperAdmin user/password you need to have/create to login to the Zabbix API (this is for grabbing the information of the event via the Zabbix API). |
+| **"mail_from"** | Must be a valid e-mail address which represents the 'from' address in the mails that are sent (ie. "zabbix.mailgraph.noreply@domain.com") that is acceptable by your mail server. |
+| **"period"** | Must be a valid Zabbix period (like "1d", "1w" or "48h") that will be applied to the graph. Default is "48h" when not specified. |
+| **"period_header"** | Is the header displayed above the graph. For example "Last 48 hours". Defaults to 'period' when not specified. |
+| **"graph_match"** | Is the matching method while searching for graphs ('Exact','Other'). |
+| **"smtp_server"** and **"smtp_port"** | To define the SMTP server and port to be used. |
+| **"smtp_transport"** and **"smtp_strict"** | To define the SMTP transport methode ('none','tls','ssl'; defaults to 'none') and whether certificate checking is strict ('yes','no'; defaults to 'yes'). |
+
+# Load the Media Type "MailGraph" into Zabbix
+- Login to your Zabbix instance
+- Goto "Administration" => "Media yypes"
+- Import the "mailGraph.xml" file
+- Edit the new media type
+- Configure some of the macros associated
+
+| Macro | Description |
+| --- | --- |
+| **"baseURL"** | Must contain your Zabbix URL (ie. "https://mydomain.com/zabbix/"). Note the ending '/'! |
+| **"graphWidth"** and **"GraphHeight"** | To size the graph to your convenience (defaults to 450,120). |
+| **"showLegend"** | You can switch the graph legend on or off (1=on, 0=off). |
+| **"subhect"** | You can change the subject of the e-mail that is sent (note that the markup can be a combination of Zabbix MACRO and/or TWIG notation!). |
+| **"URL"** | Is the url to the mailGraph script (ie. "https://mydomain.com/mailGraph.php"). |
+
+# Zabbix Actions configuration
+At this point the Media type is ready for configuration under "actions" as per the regular way of Zabbix alert processing. Please refer to the manual how to configure.
