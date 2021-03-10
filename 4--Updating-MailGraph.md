@@ -1,5 +1,5 @@
 If a new version comes around:
 - Always copy the 'mailGraph.php' code (overwrite the existing version)
 - Always copy the javascript code into the Media Type (open the code editor within Zabbix for this purpose)
-- (Optional) Look for new configuration options (read through the [[Configuration]] and [[Trigger Tags]] pages)
+- (Optional) Look for new configuration options (read through the [[2- Configuration]] and [[3- Trigger Tags]] pages)
 - (Optional) Look at config.json.template* for new options
