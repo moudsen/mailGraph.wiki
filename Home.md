@@ -15,4 +15,7 @@ MailGraph is a Zabbix Media type that sends template based e-mails with one or m
 * [[Z- Zabbix developer/support related]]
 
 ## Feature list
-(work in progress)
+- Configurable template (HTML and Plain Text) using "Twig" to allow for conditional markup and more (Responsive template to start with included)
+- Embedding multiple periods (1-4) of the same Graph in the mail
+- Fine tuning per Trigger via Tags (point to specific Graph, different periods of time)
+- Mail server support for TLS and SSL
