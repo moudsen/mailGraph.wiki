@@ -1,3 +1,3 @@
-1. Proxy settings are not forwarded to MailGraph (yet). This will become supported in a later version.
+No major issues at this moment.
 
-Details and other issues can be found in the "Issues" register.
+Details and/or other issues can be found in the "Issues" register.
