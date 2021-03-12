@@ -29,15 +29,23 @@
 - Goto "Administration" => "Media yypes"
 - Import the "mailGraph.xml" file
 - Edit the new media type
-- Configure some of the macros associated
+- Configure some of the parameters associated
 
-| Macro | Description |
+| Parameter | Description |
 | :--- | :--- |
 | **"baseURL"** | Must contain your Zabbix URL (ie. "https://mydomain.com/zabbix/"). Note the ending '/'! |
 | **"graphWidth"** and **"GraphHeight"** | To size the graph to your convenience (defaults to 450,120). |
 | **"showLegend"** | You can switch the graph legend on or off (1=on, 0=off). |
-| **"subhect"** | You can change the subject of the e-mail that is sent (note that the markup can be a combination of Zabbix MACRO and/or TWIG notation!). |
+| **"subject"** | You can change the subject of the e-mail that is sent (note that the markup can be a combination of Zabbix MACRO and/or TWIG notation!). |
 | **"URL"** | Is the url to the mailGraph script (ie. "https://mydomain.com/mailGraph.php"). |
+| **"HTTPProxy"** | Proxy URL (i.e. 10.20.30.40:8080) that will be used by MailGraph to reach Zabbix. |
+| **"period"** | Define the period of a Graph (Zabbix time notation, i.e. "4h" for 4 hours). |
+| **"period_header"** | Define the header that will be displayed above the Graph (i.e. "4 hours"). |
+| **"periods"** | Define multiple periods (max 4) for embedding multiple periods of the same graph in the message (i.e. "10m,4h,1d,7d"). |
+| **"periods_header"** | Headers associated to these periods (i.e. "Last 10 minutes,Last 4 hours,Last day,Last 7 days"). |
+| **"debug"** | To attach debug logging to the mail message (0=off,1=on). |
+
+Some of the defined default parameters (like "{TRIGGER.ID}") are important to MailGraph functioning correctly. Please do not touch or change these parameters!
 
 # Zabbix Actions configuration
 At this point the Media type is ready for configuration under "actions" as per the regular way of Zabbix alert processing. Please refer to the manual how to configure.
