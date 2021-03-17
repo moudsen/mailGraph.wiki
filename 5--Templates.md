@@ -39,6 +39,6 @@ Values available:
 | `{{ LOG_HTML }}` | Script log in HTML format |
 | `{{ LOG_PLAIN }}` | Script log in PLAIN text format |
 
-You can define _CUSTOM_ information that is passed from Zabbix by introducing a Macro in Zabbix in the MailGraph Media type of which the name starts with 'info'. Each 'infoXXX' will be made available for use in the template as {{ infoXXX }} with exactly the same name and will be HTML-escaped automatically. 
+You can define _CUSTOM_ information that is passed from Zabbix by introducing a Macro in Zabbix in the MailGraph Media type of which the name starts with 'info'. Each `infoXXX` will be made available for use in the template as `{{ infoXXX }}` with exactly the same name and will be HTML-escaped automatically. 
 
 This allows you to add _any_ other information you want to pass from Zabbix straight into the template ...
