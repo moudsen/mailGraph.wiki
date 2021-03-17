@@ -14,15 +14,15 @@
 # Configurable options in config.json
 | Options | Description |
 | :--- | :--- |
-| **"script_baseurl"** | Should point to the URL of your directory where MailGraph is installed (ie. "https://mydomain.com/"). Note the ending '/'! |
-| **"zabbix_user"** and **zabbix_user_pwd** | Must be a Zabbix SuperAdmin user/password you need to have/create to login to Zabbix (this is for grabbing the images via the regular Zabbix routines). |
-| **"zabbix_user_api"** and **zabbix_user_pwd** | Must also be a Zabbix SuperAdmin user/password you need to have/create to login to the Zabbix API (this is for grabbing the information of the event via the Zabbix API). |
-| **"mail_from"** | Must be a valid e-mail address which represents the 'from' address in the mails that are sent (ie. "zabbix.mailgraph.noreply@domain.com") that is acceptable by your mail server. |
-| **"period"** | Must be a valid Zabbix period (like "1d", "1w" or "48h") that will be applied to the graph. Default is "48h" when not specified. |
-| **"period_header"** | Is the header displayed above the graph. For example "Last 48 hours". Defaults to 'period' when not specified. |
-| **"graph_match"** | Is the matching method while searching for graphs ('Exact','Other'). |
-| **"smtp_server"** and **"smtp_port"** | To define the SMTP server and port to be used. |
-| **"smtp_transport"** and **"smtp_strict"** | To define the SMTP transport methode ('none','tls','ssl'; defaults to 'none') and whether certificate checking is strict ('yes','no'; defaults to 'yes'). |
+| `script_baseurl` | Should point to the URL of your directory where MailGraph is installed (ie. "https://mydomain.com/"). Note the ending '/'! |
+| `zabbix_user` and `zabbix_user_pwd` | Must be a Zabbix SuperAdmin user/password you need to have/create to login to Zabbix (this is for grabbing the images via the regular Zabbix routines). |
+| `zabbix_user_api` and `zabbix_user_pwd` | Must also be a Zabbix SuperAdmin user/password you need to have/create to login to the Zabbix API (this is for grabbing the information of the event via the Zabbix API). |
+| `mail_from` | Must be a valid e-mail address which represents the 'from' address in the mails that are sent (ie. "zabbix.mailgraph.noreply@domain.com") that is acceptable by your mail server. |
+| `period` | Must be a valid Zabbix period (like "1d", "1w" or "48h") that will be applied to the graph. Default is "48h" when not specified. |
+| `period_header` | Is the header displayed above the graph. For example "Last 48 hours". Defaults to 'period' when not specified. |
+| `graph_match` | Is the matching method while searching for graphs ('Exact','Other'). |
+| `smtp_server` and `smtp_port` | To define the SMTP server and port to be used. |
+| `smtp_transport` and `smtp_strict` | To define the SMTP transport methode ('none','tls','ssl'; defaults to 'none') and whether certificate checking is strict ('yes','no'; defaults to 'yes'). |
 
 Note that config.json can also hold entries starting with "cli_". Such entries are used in case of [[8- Troubleshooting]].
 
@@ -35,19 +35,19 @@ Note that config.json can also hold entries starting with "cli_". Such entries a
 
 | Parameter | Description |
 | :--- | :--- |
-| **"baseURL"** | Must contain your Zabbix URL (ie. "https://mydomain.com/zabbix/"). Note the ending '/'! |
-| **"graphWidth"** and **"GraphHeight"** | To size the graph to your convenience (defaults to 450,120). |
-| **"showLegend"** | You can switch the graph legend on or off (1=on, 0=off). |
-| **"subject"** | You can change the subject of the e-mail that is sent (note that the markup can be a combination of Zabbix MACRO and/or TWIG notation!). |
-| **"URL"** | Is the url to the mailGraph script (ie. "https://mydomain.com/mailGraph.php"). |
-| **"HTTPProxy"** | Proxy URL (i.e. 10.20.30.40:8080) that will be used by MailGraph to reach Zabbix. |
-| **"period"** | Define the period of a Graph (Zabbix time notation, i.e. "4h" for 4 hours). |
-| **"period_header"** | Define the header that will be displayed above the Graph (i.e. "4 hours"). |
-| **"periods"** | Define multiple periods (max 4) for embedding multiple periods of the same graph in the message (i.e. "10m,4h,1d,7d"). |
-| **"periods_header"** | Headers associated to these periods (i.e. "Last 10 minutes,Last 4 hours,Last day,Last 7 days"). |
-| **"debug"** | To attach debug logging to the mail message (0=off,1=on). |
+| `baseURL` | Must contain your Zabbix URL (ie. "https://mydomain.com/zabbix/"). Note the ending '/'! |
+| `graphWidth` and `GraphHeight` | To size the graph to your convenience (defaults to 450,120). |
+| `showLegend` | You can switch the graph legend on or off (1=on, 0=off). |
+| `subject` | You can change the subject of the e-mail that is sent (note that the markup can be a combination of Zabbix MACRO and/or TWIG notation!). |
+| `URL` | Is the url to the mailGraph script (ie. "https://mydomain.com/mailGraph.php"). |
+| `HTTPProxy` | Proxy URL (i.e. 10.20.30.40:8080) that will be used by MailGraph to reach Zabbix. |
+| `period` | Define the period of a Graph (Zabbix time notation, i.e. "4h" for 4 hours). |
+| `period_header` | Define the header that will be displayed above the Graph (i.e. "4 hours"). |
+| `periods` | Define multiple periods (max 4) for embedding multiple periods of the same graph in the message (i.e. "10m,4h,1d,7d"). |
+| `periods_header` | Headers associated to these periods (i.e. "Last 10 minutes,Last 4 hours,Last day,Last 7 days"). |
+| `debug` | To attach debug logging to the mail message (0=off,1=on). |
 
-Some of the defined default parameters (like "{TRIGGER.ID}") are important to MailGraph functioning correctly. Please do not touch or change these parameters!
+Some of the defined default parameters (like `{TRIGGER.ID}`) are important to MailGraph functioning correctly. Please do not touch or change these parameters!
 
 # Zabbix Actions configuration
 At this point the Media type is ready for configuration under "actions" as per the regular way of Zabbix alert processing. Please refer to the manual how to configure.
