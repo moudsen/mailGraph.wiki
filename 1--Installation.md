@@ -35,4 +35,5 @@ The code has been tested with the following software versions:
 - Copy `config/config.json.template` to your `/config` directory and rename to `config.json` (we will configure in the next step).
   - Use config.json.template.multigraph if you would like to add multiple periods of the same graph to the message!
 - Copy `templates/html.template` and `templates/plain.template` to your `/templates` directory
+- Ensure that the directories and contents is readable to the web server user, for example: `chown -R apache.apache *`.
 - Copy `mailGraph.xml` to a location where you can upload the Media Type definition to Zabbix (we will load into / configure in Zabbix in the next steps under [[2- Configuration]])
