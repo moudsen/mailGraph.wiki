@@ -17,6 +17,6 @@ To facilitate troubleshooting, you can:
 In case of an issue that happens before an e-mail is sent, you can also perform a CLI based test:
 - `php mailGraph.php test`
 
-For this to work you need to configure the "cli_*" settings in config.json to make this work!
+For this to work you need to configure the "cli_*" settings in config.json!
 
 Last resort is to raise an issue in this repository and I will try to assist as soon as possible to fix it!
