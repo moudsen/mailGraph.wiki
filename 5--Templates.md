@@ -30,10 +30,11 @@ Values available:
 | {{ EVENT_SEVERITY }} | Severity of the event |
 | {{ EVENT_STATUS }} | Status of the event |
 | {{ EVENT_URL }} | URL of the event details in Zabbix |
-| {{ GRAPH_ID }} | Id of the (first) associated graph |
-| {{ GRAPH_NAME }} | The name of this graph |
-| {{ GRAPH_URLx }} | URL to the graph(s) (assuming script produces to an accessible location for plain mails). "x" can be 1-4. |
-| {{ GRAPH_CIDx }} | IMG embed string (<img src="{{ GRAPH_CID1 }}" />). "x" can be 1-4. |
+| {{ GRAPH_ID }} | Id of the associated graph to the Trigger |
+| {{ GRAPH_NAME }} | The (Zabbix) name of this graph |
+| {{ <GRAPHS>.URL }} | (Array) URL to the graph (assuming script produces to an accessible location for plain mails). |
+| {{ <GRAPHS>.HEADER }} | (Array) Header of the graph. | |
+| {{ <GRAPHS>.CID }} | (Array) IMG embed string (<img src="{{ <GRAPHS>.CID }}" />). |
 | {{ GRAPH_MATCH }} | Whether the located graph directly relates to the main trigger item or not ('Exact','Other') |
 | {{ LOG_HTML }} | Script log in HTML format |
 | {{ LOG_PLAIN }} | Script log in PLAIN text format |
