@@ -6,4 +6,4 @@
 Always welcome! Brainfarts from my end:
 | Enhancement |
 | :--- |
-| Ability to switch templates via Tags in a Trigger. |
+| Ability to switch templates via custom Tags in a Trigger. |
