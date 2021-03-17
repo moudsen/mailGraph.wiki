@@ -24,6 +24,8 @@
 | **"smtp_server"** and **"smtp_port"** | To define the SMTP server and port to be used. |
 | **"smtp_transport"** and **"smtp_strict"** | To define the SMTP transport methode ('none','tls','ssl'; defaults to 'none') and whether certificate checking is strict ('yes','no'; defaults to 'yes'). |
 
+Note that config.json can also hold entries starting with "cli_". Such entries are used in case of Troubleshooting.
+
 # Load the Media Type "MailGraph" into Zabbix
 - Login to your Zabbix instance
 - Goto "Administration" => "Media yypes"
