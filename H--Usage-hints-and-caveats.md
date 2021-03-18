@@ -1,0 +1,2 @@
+## Zabbix caching
+Please consider using the PERIOD/PERIODS settings wisely as Zabbix will place requested values into it's Cache, likely resulting in "Zabbix value cache working in low memory mode" issues!
