@@ -12,6 +12,7 @@ MailGraph is a Zabbix Media type that sends template based e-mails with one or m
 * [[7- Known issues]]
 * [[8- Troubleshooting]]
 * [[9- Roadmap]]
+* [[H- Usage hints and caveats]]
 * [[L- Links]]
 * [[Z- Zabbix developer/support related]]
 
