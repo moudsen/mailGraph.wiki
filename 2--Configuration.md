@@ -47,7 +47,7 @@ Note that config.json can also hold entries starting with "cli_". Such entries a
 | `periods_header` | Headers associated to these periods (i.e. "Last 10 minutes,Last 4 hours,Last day,Last 7 days"). |
 | `debug` | To attach debug logging to the mail message (0=off,1=on). |
 
-Some of the defined default parameters (like `{TRIGGER.ID}`) are important to MailGraph functioning correctly. Please do not touch or change these parameters!
+Some of the defined default parameters (like `{EVENT.ID}`) are important to MailGraph functioning correctly. Please do not touch or change these parameters!
 
 # Zabbix Actions configuration
 At this point the Media type is ready for configuration under "actions" as per the regular way of Zabbix alert processing. Please refer to the manual how to configure.
