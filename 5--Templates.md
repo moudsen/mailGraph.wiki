@@ -34,7 +34,7 @@ Values available:
 | `{{ GRAPH_NAME }}` | The (Zabbix) name of this graph |
 | `{{ <GRAPHS>.URL }}` | (Array) URL to the graph (assuming script produces to an accessible location for plain mails). |
 | `{{ <GRAPHS>.HEADER }}` | (Array) Header of the graph. | |
-| `{{ <GRAPHS>.CID }}` | (Array) IMG embed string (<img src="{{ <GRAPHS>.CID }}" />). |
+| `{{ <GRAPHS>.CID }}` | (Array) IMG embed string (`<img src="{{ <GRAPHS>.CID }}" />`). |
 | `{{ GRAPH_MATCH }}` | Whether the located graph directly relates to the main trigger item or not ('Exact','Other') |
 | `{{ LOG_HTML }}` | Script log in HTML format |
 | `{{ LOG_PLAIN }}` | Script log in PLAIN text format |
