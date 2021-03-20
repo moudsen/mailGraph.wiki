@@ -16,4 +16,4 @@ Next to adding "item" related graphs, you can also direct MailGraph to add addit
 
 When done, pickup the Screen ID (look at the URLs displayed on the "Screens" list) and configure a Tag named `mailGraph.screen` to the Trigger or Host. You can also define `mailGraph.screenPeriod` to set the time period that will be displayed for the graphs of this Screen and `mailGraph.screenPeriodHeader` to set a more readable period header (defaults to `mailGraph.screenPeriod`).
 
-To ensure the graphs are embedded you need to process the `GRAPHS_T` (Trigger) and `GRAPHS_H` (Host) arrays in TWIG (take a look at `html.template`).  Take a look at [[5- Templates]] for additional fields that are available using this function.
+To ensure the graphs are embedded you need to process the `GRAPHS_T` (Trigger) and `GRAPHS_H` (Host) arrays in TWIG (take a look at `html.template`).  Take a look at [[5- Templates]] for additional fieldd that are available if you decide to use these Tags.
