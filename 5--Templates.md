@@ -38,20 +38,20 @@ Values available from MailGraph:
 | `{{ <GRAPHS_I>.URL }}` | (Array) URL to the ITEM graph (assuming script produces to an accessible location for plain mails). |
 | `{{ <GRAPHS_I>.HEADER }}` | (Array) Header of the ITEM graph. |
 | `{{ <GRAPHS_I>.CID }}` | (Array) IMG embed string (`<img src="{{ <GRAPHS_I>.CID }}" />`). |
-| `{{ TRIGGER_SCREEN }}' | Screen ID from the defined Trigger tag. |
+| `{{ TRIGGER_SCREEN }}` | Screen ID from the defined Trigger tag. |
 | `{{ <GRAPHS_T>.PATH }}` | (Array) Absolute path to the generated TRIGGER image. |
 | `{{ <GRAPHS_T>.URL }}` | (Array) URL to the TRIGGER graph (assuming script produces to an accessible location for plain mails). |
 | `{{ <GRAPHS_T>.CID }}` | (Array) IMG embed string (`<img src="{{ <GRAPHS_T>.CID }}" />`). |
 | `{{ GRAPHS_T_LINK }}` | URL to the Zabbix SCREEN of the Trigger from which the images were taken. |
 | `{{ GRAPHS_T_HEADER }}` | The Zabbix SCREEN name. ||
-| '{{ GRAPHS_T_PERIODHEADER }}` | Header to display representing the time period (defaults to `period` in `config.json` or to the `mailGraph.screenPeriod` Tag of the Trigger). |
+| `{{ GRAPHS_T_PERIODHEADER }}` | Header to display representing the time period (defaults to `period` in `config.json` or to the `mailGraph.screenPeriod` Tag of the Trigger). |
 | `{{ HOST_SCREEN }}` | Screen ID from the defined Host tag. |
 | `{{ <GRAPHS_H>.PATH }}` | (Array) Absolute path to the generated HOST image. |
 | `{{ <GRAPHS_H>.URL }}` | (Array) URL to the HOST graph (assuming script produces to an accessible location for plain mails). |
 | `{{ <GRAPHS_H>.CID }}` | (Array) IMG embed string (`<img src="{{ <GRAPHS_H>.CID }}" />`). |
-| `{{ GRAPHS_H_LINK }}' | URL to the Zabbix SCREEN of the Host from which the images were taken. |
-| `{{ GRAPHS_H_HEADER }}' | The Zabbix SCREEN name. ||
-| '{{ GRAPHS_H_PERIODHEADER }}' | Header to display representing the time period (defaults to `period` in `config.json` or to the `mailGraph.screenPeriod` Tag of the Host). |
+| `{{ GRAPHS_H_LINK }}` | URL to the Zabbix SCREEN of the Host from which the images were taken. |
+| `{{ GRAPHS_H_HEADER }}` | The Zabbix SCREEN name. ||
+| `{{ GRAPHS_H_PERIODHEADER }}` | Header to display representing the time period (defaults to `period` in `config.json` or to the `mailGraph.screenPeriod` Tag of the Host). |
 | `{{ LOG_HTML }}` | Script log in HTML format |
 | `{{ LOG_PLAIN }}` | Script log in PLAIN text format |
 
