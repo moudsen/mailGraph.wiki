@@ -5,7 +5,7 @@ MailGraph is a Zabbix Media type that sends template based e-mails with one or m
 
 * [[1- Installation]]
 * [[2- Configuration]]
-* [[3- Trigger Tags]]
+* [[3- Zabbix Tags and Macros]]
 * [[4- Updating MailGraph]]
 * [[5- Templates]]
 * [[6- MailGraph logic]]
