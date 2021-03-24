@@ -23,6 +23,7 @@
 | `graph_match` | Is the matching method while searching for graphs ('Exact','Other'). |
 | `smtp_server` and `smtp_port` | To define the SMTP server and port to be used. |
 | `smtp_transport` and `smtp_strict` | To define the SMTP transport methode ('none','tls','ssl'; defaults to 'none') and whether certificate checking is strict ('yes','no'; defaults to 'yes'). |
+| `smtp_username` and `smtp_password` | To define the username and password used for accessing the SMTP server. |
 
 Note that config.json can also hold entries starting with "cli_". Such entries are used in case of [[8- Troubleshooting]].
 
