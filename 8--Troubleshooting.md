@@ -4,7 +4,7 @@ In general if something goes wrong (no output), use the following sequence to id
 3. If the popup message says "Syntax Error" something went wrong with the processing during the script. In this case you have to investigate a bit more what is happening.
 
 ## If the Action Log shows "failed"
-The easiest way to test what is happening is to go to `Administration => `Media types` and hit the `Test` link at the right hand side for MailGraph.
+The easiest way to test what is happening is to go to `Administration` => `Media types` and hit the `Test` link at the right hand side for MailGraph.
 - Replace relevant macros with information (`eventId`, `triggerId`, `itemId`, `recipient`, `baseUrl` and `URL`) and hit `Test`
 - The last line in the result or the log provided at the bottom will tell you what the actual problem is (most likely an access or connectivity issue)
 - Fix accordingly and retry
@@ -21,6 +21,21 @@ In case of an issue that happens before an e-mail is sent, you can also perform 
 - `php mailGraph.php test`
 
 For this to work you need to configure the `cli_*` settings in config.json!
+
+| Setting | Description |
+| --- | --- |
+| `cli_itemId` | (Mandatory) Reference to the actual Zabbix item ID that must be used for testing the code. |
+| `cli_eventId` | (Mandatory) Reference to the actual Zabbix event ID that must be used for testing the code. |
+| `cli_recipient` | (Mandatory) Recipient address that will receive this particular test mail. |
+| `cli_baseURL` | (Mandatory) Reference to the web address where MailGraph is installed. |
+| `cli_duration` | (Mandatory) Fake Zabbix duration (in minutes) of the event. |
+| `cli_subject` | To specify the subject of the e-mail message (this may contain TWIG elements). Note that opposite to regular usage in Zabbix, Zabbix macros of values are not evaluated! |
+| `cli_period` | Must be a valid Zabbix period (like "1d", "1w" or "48h") that will be applied to the graph. Default is "48h" when not specified. |
+| `cli_period_header` | Is the header displayed above the graph. For example "Last 48 hours". Defaults to 'period' when not specified. |
+| `cli_periods` | Define multiple periods (max 4) for embedding multiple periods of the same graph in the message (i.e. "10m,4h,1d,7d"). |
+| `cli_periods_headers` | Headers associated to these periods (i.e. "Last 10 minutes,Last 4 hours,Last day,Last 7 days"). |
+| `cli_debug` | To attach debug logging to the mail message (0=off,1=on). |
+| `cli_proxy` | Proxy URL (i.e. 10.20.30.40:8080) that will be used by MailGraph to reach Zabbix. |
 
 ## If all fails to resolve the issue ...
 Your last resort is to raise an issue in this repository and I will try to assist as soon as possible to fix it!
