@@ -34,7 +34,7 @@ Values available from MailGraph:
 | `{{ GRAPH_NAME }}` | The (Zabbix) name of this ITEM graph. |
 | `{{ GRAPH_MATCH }}` | Whether the located ITEM graph directly relates to the main trigger item or not ('Exact','Other'). |
 | `{{ GRAPH_ZABBIXLINK }}` | URL of the ITEM graph form in Zabbix. |
-| `{{ <GRAPHS_I>.PATH }}` | Absolute path to the generated ITEM image. |
+| `{{ <GRAPHS_I>.PATH }}` | (Array) Absolute path to the generated ITEM image. |
 | `{{ <GRAPHS_I>.URL }}` | (Array) URL to the ITEM graph (assuming script produces to an accessible location for plain mails). |
 | `{{ <GRAPHS_I>.HEADER }}` | (Array) Header of the ITEM graph. |
 | `{{ <GRAPHS_I>.CID }}` | (Array) IMG embed string (`<img src="{{ <GRAPHS_I>.CID }}" />`). |
