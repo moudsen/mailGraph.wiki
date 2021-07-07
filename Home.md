@@ -1,5 +1,5 @@
 ## mailGraph
-_Current version: v1.25_
+_Current version: v1.29_
 
 MailGraph is a Zabbix Media type that sends template based e-mails with one or more embedded images regarding a triggered problem.
 
