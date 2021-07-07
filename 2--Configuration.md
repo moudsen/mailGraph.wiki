@@ -2,7 +2,7 @@
 - Goto your /config directory you've created in the Installation step.
 - Two ways to configure the config.json file:
   * with **config.php** or
-  * with your favorite text editor (note that you must have knowledge of JSON format to use this option!)
+  * with your favorite text editor (note that you must have knowledge of JSON format to use this option! You can validate your code by executing the LIST command with config.php as per below)
 
 # Using config.php
 | Command | Description |
