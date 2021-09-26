@@ -7,25 +7,25 @@ Each Zabbix Trigger can have it's own specific settings which can configured thr
 | `mailGraph.period_header` | To set a specific graph period header for this particular Trigger like "Last 4 hours". Defaults to `mailGraph.period`. |
 | `mailGraph.periods` | To set a specific set of graph periods for this particular Trigger like "10m,4h,12h,7d" (maximum of 4 allowed). |
 | `mailGraph.periods_headers` | To set a specific set of graph period headers for this particular Trigger like "Last 10 minutes,Last 4 hours,Last 12 hours,Last 7 days". |
-| `mailGraph.graph` | To set a specific graph to be embedded for this particular Trigger. |
+| `mailGraph.graph` | To set a specific graph ID to be embedded for this particular Trigger. |
 | `mailGraph.showLegend` | To set a specific graph to show or hide for this particular Trigger. |
 | `mailGraph.graphHeight` | To set a specific graph height for this particular Trigger. |
 | `mailGraph.graphWidth` | To set a specific graph width for this particular Trigger. |
 | `mailGraph.debug` | To enable the attachment of the log file of MailGraph processing for this particular Trigger to each mail message (0=off,1=on). |
-| `mailGraph.screen` | To specificy a Screen from which all graphs will be embedded in the e-mail. |
+| `mailGraph.screen` | To specificy a Screen ID from which all graphs will be embedded in the e-mail. |
 | `mailGraph.screenPeriod` | To specify the period of all the graphs of the Screen. Defaults to `mailGraph.period` or the first period in `mailGraph.periods`. |
 | `mailGraph.screenPeriodHeader` | To specify the period header for the section in which all the graphs of the Screen will be displayed. Defaults to `mailGraph.period_header` or the first header in `mailGraph.periods_headers`. |
 
 ## Host Tags
 | Tag | Description |
 | :--- | :--- |
-| `mailGraph.screen` | To specificy a Screen from which all graphs will be embedded in the e-mail. |
+| `mailGraph.screen` | To specificy a Screen ID from which all graphs will be embedded in the e-mail. |
 | `mailGraph.screenPeriod` | To specify the period of all the graphs of the Screen. |
 | `mailGraph.screenPeriodHeader` | To specify the period header for the section in which all the graphs of the Screen will be displayed. |
 
 ## Host Macros
 | Macro | Description |
 | :--- | :--- |
-| `mailGraph.screen` | To specificy a Screen from which all graphs will be embedded in the e-mail. |
+| `mailGraph.screen` | To specificy a Screen ID from which all graphs will be embedded in the e-mail. |
 | `mailGraph.screenPeriod` | To specify the period of all the graphs of the Screen. |
 | `mailGraph.screenPeriodHeader` | To specify the period header for the section in which all the graphs of the Screen will be displayed. |
