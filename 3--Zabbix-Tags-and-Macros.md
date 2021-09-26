@@ -1,5 +1,7 @@
 ## Trigger Tags
-Each Zabbix Trigger can have it's own specific settings which can configured through Tags (note that such settings will override any other settings from config.php):
+Trigger Tags can adjust behavior of mailGraph to change parameters or to point to a specific graph that is indirectly associated to the trigger (this allows you to add graphs that are relevant to the information you need to troubleshoot or identify impact).
+
+To configure this each Zabbix Trigger can have it's own specific settings which can configured through Tags (note that such settings will override any other settings from config.php):
 
 | Tag | Description |
 | :--- | :--- |
