@@ -19,6 +19,7 @@ The code has been tested with the following software versions:
 # Prepare the installation
 - Download or clone this repository
 - Pick a directory within a (virtual) host of your webserver
+- Change working directory to this new/existing directory
 - Create the directories
   - `config`
   - `images`
@@ -31,8 +32,8 @@ The code has been tested with the following software versions:
   - `composer require swiftmailer/swiftmailer`
 - Install TWIG:
   - `composer require twig/twig`
-- Copy `config/config.php` to your `/config` directory
-- Copy `config/config.json.template` to your `/config` directory and rename to `config.json` (we will configure in the next step).
+- Copy `config/config.php` to the `/config` directory
+- Copy `config/config.json.template` to the `/config` directory and rename to `config.json` (we will configure in the next step).
   - Use config.json.template.multigraph if you would like to add multiple periods of the same graph to the message!
 - Copy `templates/html.template` and `templates/plain.template` to your `/templates` directory
 - Ensure that the directories and contents is readable to the web server user, for example: `chown -R apache.apache *`.
