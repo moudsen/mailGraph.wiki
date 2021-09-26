@@ -29,7 +29,7 @@ Note that config.json can also hold entries starting with "cli_". Such entries a
 
 # Load the Media Type "MailGraph" into Zabbix
 - Login to your Zabbix instance
-- Goto "Administration" => "Media yypes"
+- Goto "Administration" => "Media types"
 - Import the "mailGraph.xml" file
 - Edit the new media type
 - Configure some of the parameters associated
