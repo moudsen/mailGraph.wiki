@@ -19,7 +19,7 @@ For this to work create /usr/local/bin/cleanupMailGraph
 
 `#!/bin/bash
 cd /var/www/vhosts/<host directory of mailGraph.php>
-php74 mailGraph.php cleanup
+php mailGraph.php cleanup
 `
 
 and allow for execution:
