@@ -18,7 +18,9 @@ Usage from cron:
 For this to work create /usr/local/bin/cleanupMailGraph
 
 `#!/bin/bash`
+
 `cd /var/www/vhosts/<host directory of mailGraph.php>`
+
 `php mailGraph.php cleanup`
 
 and allow for execution:
