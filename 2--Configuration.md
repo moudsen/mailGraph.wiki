@@ -16,7 +16,8 @@
 | :--- | :--- |
 | `script_baseurl` | Should point to the URL of your directory where MailGraph is installed (ie. "https://mydomain.com/"). Note the ending '/'! |
 | `zabbix_user` and `zabbix_user_pwd` | Must be a Zabbix SuperAdmin user/password you need to have/create to login to Zabbix (this is for grabbing the images via the regular Zabbix routines). |
-| `zabbix_user_api` and `zabbix_user_pwd` | Must also be a Zabbix SuperAdmin user/password you need to have/create to login to the Zabbix API (this is for grabbing the information of the event via the Zabbix API). |
+| `zabbix_user_api` and `zabbix_user_pwd` | Must also be a Zabbix SuperAdmin user/password you need to have/create to login to the Zabbix API (this is for grabbing the information of the event via the Zabbix API).
+When ommitted zabbix_user and zabbix_user_pwd will be used.|
 | `mail_from` | Must be a valid e-mail address which represents the 'from' address in the mails that are sent (ie. "zabbix.mailgraph.noreply@domain.com") that is acceptable by your mail server. |
 | `period` | Must be a valid Zabbix period (like "1d", "1w" or "48h") that will be applied to the graph. Default is "48h" when not specified. |
 | `period_header` | Is the header displayed above the graph. For example "Last 48 hours". Defaults to 'period' when not specified. |
