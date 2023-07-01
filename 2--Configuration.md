@@ -16,8 +16,7 @@
 | :--- | :--- |
 | `script_baseurl` | Should point to the URL of your directory where MailGraph is installed (ie. "https://mydomain.com/"). Note the ending '/'! |
 | `zabbix_user` and `zabbix_user_pwd` | Must be a Zabbix SuperAdmin user/password you need to have/create to login to Zabbix (this is for grabbing the images via the regular Zabbix routines). |
-| `zabbix_user_api` and `zabbix_user_pwd` | Must also be a Zabbix SuperAdmin user/password you need to have/create to login to the Zabbix API (this is for grabbing the information of the event via the Zabbix API).
-When ommitted zabbix_user and zabbix_user_pwd will be used.|
+| `zabbix_user_api` and `zabbix_user_pwd` | Must also be a Zabbix SuperAdmin user/password you need to have/create to login to the Zabbix API (this is for grabbing the information of the event via the Zabbix API). _When ommitted zabbix_user and zabbix_user_pwd will be used._ |
 | `mail_from` | Must be a valid e-mail address which represents the 'from' address in the mails that are sent (ie. "zabbix.mailgraph.noreply@domain.com") that is acceptable by your mail server. |
 | `period` | Must be a valid Zabbix period (like "1d", "1w" or "48h") that will be applied to the graph. Default is "48h" when not specified. |
 | `period_header` | Is the header displayed above the graph. For example "Last 48 hours". Defaults to 'period' when not specified. |
@@ -49,6 +48,8 @@ Note that config.json can also hold entries starting with "cli_". Such entries a
 | `periods` | Define multiple periods (max 4) for embedding multiple periods of the same graph in the message (i.e. "10m,4h,1d,7d"). |
 | `periods_header` | Headers associated to these periods (i.e. "Last 10 minutes,Last 4 hours,Last day,Last 7 days"). |
 | `debug` | To attach debug logging to the mail message (0=off,1=on). |
+
+Save your configuration with "Update".
 
 Some of the defined default parameters (like `{EVENT.ID}`) are important to MailGraph functioning correctly. Please do not touch or change these parameters!
 
