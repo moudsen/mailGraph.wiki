@@ -10,9 +10,9 @@ This code has been tested with Zabbix 5 on Linux with a local Postfix. Not sure 
 - That you are familiar with Zabbix 5.x (specifically for setting up "Actions")
 
 The code has been tested with the following software versions:
-- Zabbix 5.0.5
-- PHP v7.4.6
-- Swiftmailer v6.2.5
+- Zabbix 5.4.x, Zabbix 6.0.x LTS, Zabbix 6.4.x
+- PHP v7.4.6, PHP v8.2.7
+- Swiftmailer v6.2.5. v6.2.6
 - Twig v3.3.0
 - Curl 7.61.1
 
