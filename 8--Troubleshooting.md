@@ -1,20 +1,21 @@
-In general if something goes wrong (no output), use the following sequence to identify where the error has occured (and raise an issue in this repository so I can take a look at it):
-1. Goto Zabbix => Reports => Action Log and search for events with Status "Failed"
-2. Note the `itemId`, `triggerId` and `eventId` from this event for testing the Media Type manually
-3. If the popup message says "Syntax Error" something went wrong with the processing during the script. In this case you have to investigate a bit more what is happening.
+In general if something goes wrong (no output), use the following sequence to identify where the error has occured (and raise an issue in this repository so I can take a look at it if you cannot locate the issue by yourself):
+1. Goto Zabbix => Reports => Action Log and search for events with Status "Failed". Resolve issues related to Zabbix.
+2. If the popup message says "Syntax Error" something went wrong with the processing during the script. In this case you have to investigate a bit more what is happening.
+3. Note the `eventId` from this event for testing the Media Type manually
 
 ## If the Action Log shows "failed"
 The easiest way to test what is happening is to go to `Administration` => `Media types` and hit the `Test` link at the right hand side for MailGraph.
-- Replace relevant macros with information (`eventId`, `triggerId`, `itemId`, `recipient`, `baseUrl` and `URL`) and hit `Test`
+- Replace relevant macros with information (`eventId` (zero or id), `duration` (zero), `itemId` (zero), `recipient` (mail address), `baseUrl` and `URL`) and hit `Test`. Note that if you set duration to zero and eventId to zero to allow for a random problem (the last one in Zabbix) for testing.
 - The last line in the result or the log provided at the bottom will tell you what the actual problem is (most likely an access or connectivity issue)
-- Fix accordingly and retry
+- Fix accordingly and retry until success.
+- When fixed verify that any new events are actually sent by email.
 
 ## If the Action Log is okay
 To facilitate further troubleshooting, you can:
 - switch on debug logging (add Zabbix Value `debug` in the Media type configuration overview with value "1") to receive processing logs as attachment of an e-mail message (note: setting will apply system wide and generate debugging information for all events triggered)
 - add a tag `debug` with value "1" to any Trigger to receive processing logs as attachment of an e-mail message (specific only to this Trigger)
-- switch on `$cDebugMail` in mailGraph.php to receive processing logs as attachment of an e-mail message (note: also system wide)
-- to have MailGraph store logs in the `/log` directory when `$cDebug` is switched on
+- switch on `$cDebugMail` in mailGraph.php to receive processing logs as attachment of an e-mail message (note: applies system wide)
+- to review MailGraph stored logs in the `/log` directory when `$cDebug` is switched on
 
 ## Testing from the command line (CLI)
 In case of an issue that happens before an e-mail is sent, you can also perform a CLI based test:
@@ -25,10 +26,10 @@ For this to work you need to configure the `cli_*` settings in config.json!
 | Setting | Description |
 | --- | --- |
 | `cli_itemId` | (Mandatory) Reference to the actual Zabbix item ID that must be used for testing the code. |
-| `cli_eventId` | (Mandatory) Reference to the actual Zabbix event ID that must be used for testing the code. |
+| `cli_eventId` | (Mandatory) Reference to the actual Zabbix event ID that must be used for testing the code. Set to zero to have mailGraph pick a random problem (the latest) from Zabbix. |
 | `cli_recipient` | (Mandatory) Recipient address that will receive this particular test mail. |
 | `cli_baseURL` | (Mandatory) Reference to the web address where MailGraph is installed. |
-| `cli_duration` | (Mandatory) Fake Zabbix duration (in minutes) of the event. |
+| `cli_duration` | (Mandatory) Fake Zabbix duration (in minutes) of the event. Set to zero if unknown. |
 | `cli_subject` | To specify the subject of the e-mail message (this may contain TWIG elements). Note that opposite to regular usage in Zabbix, Zabbix macros of values are not evaluated! |
 | `cli_period` | Must be a valid Zabbix period (like "1d", "1w" or "48h") that will be applied to the graph. Default is "48h" when not specified. |
 | `cli_period_header` | Is the header displayed above the graph. For example "Last 48 hours". Defaults to 'period' when not specified. |
