@@ -22,7 +22,8 @@
 | `period_header` | Is the header displayed above the graph. For example "Last 48 hours". Defaults to 'period' when not specified. |
 | `graph_match` | Is the matching method while searching for graphs ('Exact','Other'). |
 | `smtp_server` and `smtp_port` | To define the SMTP server and port to be used. |
-| `smtp_transport` and `smtp_strict` | To define the SMTP transport methode ('none','tls','ssl'; defaults to 'none') and whether certificate checking is strict ('yes','no'; defaults to 'yes'). |
+| `smtp_transport` | To define the SMTP transport methode ('none','tls','ssl'; defaults to 'none'). _Obsolete per v2.11 while SwiftMailer has been replaced with PHPMailer (with AutoTLS enabled)._ |
+|  `smtp_strict` | Is TLS certificate checking strict? ('yes','no'; defaults to 'yes'). |
 | `smtp_username` and `smtp_password` | To define the username and password used for accessing the SMTP server. |
 | `retention_logs` and `retention_images` | To define the number of days before old LOG and IMAGES files are removed (details in [[A- Cleaning up LOG and IMAGES directory]]) |
 
