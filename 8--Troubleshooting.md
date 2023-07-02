@@ -5,7 +5,11 @@ In general if something goes wrong (no output), use the following sequence to id
 
 ## If the Action Log shows "failed"
 The easiest way to test what is happening is to go to `Administration` => `Media types` and hit the `Test` link at the right hand side for MailGraph.
-- Replace relevant macros with information (`eventId` (zero or id), `duration` (zero), `itemId` (zero), `recipient` (mail address), `baseUrl` and `URL`) and hit `Test`. Note that if you set duration to zero and eventId to zero to allow for a random problem (the last one in Zabbix) for testing.
+- Replace relevant macros with information and hit TEST (assuming you did configure `baseURL` and `URL` before):
+-- `{EVENT.ID}`: zero or the id located with the above instructions
+-- `{EVENT.DURATION}`: zero
+-- `{ITEM.ID}`: zero
+-- `{ALERT.SENDTO}`: mail address
 - The last line in the result or the log provided at the bottom will tell you what the actual problem is (most likely an access or connectivity issue)
 - Fix accordingly and retry until success.
 - When fixed verify that any new events are actually sent by email.
