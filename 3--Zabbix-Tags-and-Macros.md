@@ -31,3 +31,10 @@ To configure this each Zabbix Trigger can have it's own specific settings which 
 | `mailGraph.screen` | To specificy a Screen ID from which all graphs will be embedded in the e-mail. |
 | `mailGraph.screenPeriod` | To specify the period of all the graphs of the Screen. |
 | `mailGraph.screenPeriodHeader` | To specify the period header for the section in which all the graphs of the Screen will be displayed. |
+
+## Zabbix Macros ##
+It is possible to pass any Zabbix Macro value to mailGraph simply by defining the macro within the mailGraph Media Type. The Zabbix Macro is accessible in Twig with the same name while replacing "." with "_" for syntax compatibility in Twig.
+
+Example: `{ITEM.ID}` becomes available in Twig as `ITEM_ID`.
+
+The full list of Zabbix Macros can be found at https://www.zabbix.com/documentation/current/en/manual/appendix/macros/supported_by_location.
