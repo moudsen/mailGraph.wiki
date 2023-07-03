@@ -29,8 +29,10 @@ The code has been tested with the following software versions:
   - `tmp`
 - Copy `.htaccess` to the main directory _(if not using Apache make sure your webserver denies http access to /config!)_
 - Copy `mailGraph.php` to the main directory
-- Install SwiftMailer
+- Install SwiftMailer (for mailGraph < v2.12)
   - `composer require swiftmailer/swiftmailer`
+- Install PHPMailer (for mailGraph >= v2.12)
+  - `composer require phpmailer/phpmailer`
 - Install TWIG:
   - `composer require twig/twig`
 - Copy `config/config.php` to the `/config` directory
