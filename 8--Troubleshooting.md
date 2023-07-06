@@ -14,6 +14,9 @@ The easiest way to test what is happening is to go to `Administration` => `Media
 - Fix accordingly and retry until success.
 - When fixed verify that any new events are actually sent by email.
 
+_Notes_
+- Please note that when using `{EVENT.ID}`=0 for using the auto-discovery of mailGrapg to pick up the latest problem(/event) occassionally may fail if the associated host or item for this trigger no longer exists. (message "No data received"). In such case just retry the test method until a suitable event with existing host and items has been located.
+
 ## If the Action Log is okay
 To facilitate further troubleshooting, you can:
 - switch on debug logging (add Zabbix Value `debug` in the Media type configuration overview with value "1") to receive processing logs as attachment of an e-mail message (note: setting will apply system wide and generate debugging information for all events triggered)
