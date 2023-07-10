@@ -27,6 +27,8 @@
 | `smtp_username` and `smtp_password` | To define the username and password used for accessing the SMTP server. |
 | `smtp_from_address` | To define the sender e-mail address from mailGraph. If not set the default user e-mail address as configured for the mailer system will be used. If not set `mail_from` will be used (this allows for backward compatibility when using `mail_from` with mailGraph<v2.14. |
 | `smtp_from_name` | To define the sender identification name. If not set the default "mailGraph" will be used. |
+| `smtp_reply_address` | To define the e-mail address to send responses to when replying to a mailGraph message. Does not generate a reply-to if not set. |
+| `smtp_reply_name` | To define a name with the reply-to address. Default to "mailGraph feedback" if not defined. |
 | `retention_logs` and `retention_images` | To define the number of days before old LOG and IMAGES files are removed (details in [[A- Cleaning up LOG and IMAGES directory]]) |
 
 Note that config.json can also hold entries starting with "cli_". Such entries are used in case of [[8- Troubleshooting]].
