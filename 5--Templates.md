@@ -30,6 +30,7 @@ Values available from MailGraph:
 | `{{ EVENT_SEVERITY }}` | Severity of the event. |
 | `{{ EVENT_STATUS }}` | Status of the event. |
 | `{{ EVENT_URL }}` | URL of the event details in Zabbix. |
+| `{{ ACK_URL }}` | URL that jumps straight to the Acknowledge editor for the given event. |
 | `{{ GRAPH_ID }}` | Id of the associated ITEM graph to the Trigger. |
 | `{{ GRAPH_NAME }}` | The (Zabbix) name of this ITEM graph. |
 | `{{ GRAPH_MATCH }}` | Whether the located ITEM graph directly relates to the main trigger item or not ('Exact','Other'). |
