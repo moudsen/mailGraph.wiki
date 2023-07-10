@@ -25,6 +25,8 @@
 | `smtp_transport` | To define the SMTP transport methode ('none','tls','ssl'; defaults to 'none'). _Obsolete per v2.11 while SwiftMailer has been replaced with PHPMailer (with AutoTLS enabled)._ |
 |  `smtp_strict` | Is TLS certificate checking strict? ('yes','no'; defaults to 'yes'). |
 | `smtp_username` and `smtp_password` | To define the username and password used for accessing the SMTP server. |
+| `smtp_from_address` | To define the sender e-mail address from mailGraph. If not set the default user e-mail address as configured for the mailer system will be used. |
+| `smtp_from_name` | To define the sender identification name. If not set the default "mailGrapgh" will be used. |
 | `retention_logs` and `retention_images` | To define the number of days before old LOG and IMAGES files are removed (details in [[A- Cleaning up LOG and IMAGES directory]]) |
 
 Note that config.json can also hold entries starting with "cli_". Such entries are used in case of [[8- Troubleshooting]].
