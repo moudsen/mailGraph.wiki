@@ -17,7 +17,7 @@
 | `script_baseurl` | Should point to the URL of your directory where MailGraph is installed (ie. "https://mydomain.com/"). Note the ending '/'! |
 | `zabbix_user` and `zabbix_user_pwd` | Must be a Zabbix SuperAdmin user/password you need to have/create to login to Zabbix (this is for grabbing the images via the regular Zabbix routines). |
 | `zabbix_user_api` and `zabbix_user_pwd` | Must also be a Zabbix SuperAdmin user/password you need to have/create to login to the Zabbix API (this is for grabbing the information of the event via the Zabbix API). _When ommitted zabbix_user and zabbix_user_pwd will be used._ |
-| `mail_from` | Must be a valid e-mail address which represents the 'from' address in the mails that are sent (ie. "zabbix.mailgraph.noreply@domain.com") that is acceptable by your mail server. |
+| `mail_from` | Must be a valid e-mail address which represents the 'from' address in the mails that are sent (ie. "zabbix.mailgraph.noreply@domain.com") that is acceptable by your mail server. Note: replaced by `smtp_from_address` but remains in place for backward compatibility. If `smtp_from_address` is defined `mail_from` will be ignored. |
 | `period` | Must be a valid Zabbix period (like "1d", "1w" or "48h") that will be applied to the graph. Default is "48h" when not specified. |
 | `period_header` | Is the header displayed above the graph. For example "Last 48 hours". Defaults to 'period' when not specified. |
 | `graph_match` | Is the matching method while searching for graphs ('Exact','Other'). |
@@ -25,8 +25,8 @@
 | `smtp_transport` | To define the SMTP transport methode ('none','tls','ssl'; defaults to 'none'). _Obsolete per v2.11 while SwiftMailer has been replaced with PHPMailer (with AutoTLS enabled)._ |
 |  `smtp_strict` | Is TLS certificate checking strict? ('yes','no'; defaults to 'yes'). |
 | `smtp_username` and `smtp_password` | To define the username and password used for accessing the SMTP server. |
-| `smtp_from_address` | To define the sender e-mail address from mailGraph. If not set the default user e-mail address as configured for the mailer system will be used. |
-| `smtp_from_name` | To define the sender identification name. If not set the default "mailGrapgh" will be used. |
+| `smtp_from_address` | To define the sender e-mail address from mailGraph. If not set the default user e-mail address as configured for the mailer system will be used. If not set `mail_from` will be used (this allows for backward compatibility when using `mail_from` with mailGraph<v2.14. |
+| `smtp_from_name` | To define the sender identification name. If not set the default "mailGraph" will be used. |
 | `retention_logs` and `retention_images` | To define the number of days before old LOG and IMAGES files are removed (details in [[A- Cleaning up LOG and IMAGES directory]]) |
 
 Note that config.json can also hold entries starting with "cli_". Such entries are used in case of [[8- Troubleshooting]].
