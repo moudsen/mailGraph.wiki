@@ -15,7 +15,12 @@ The easiest way to test what is happening is to go to `Administration` => `Media
 - When fixed verify that any new events are actually sent by email.
 
 _Notes_
-- Please note that when using `{EVENT.ID}`=0 for using the auto-discovery of mailGrapg to pick up the latest problem(/event) occassionally may fail if the associated host or item for this trigger no longer exists. (message "No data received"). In such case just retry the test method until a suitable event with existing host and items has been located.
+The folllowing logic applies in case `{EVENT.ID}`=0 or `cli_eventId`=0
+- Try to pick the latest event detected via the Zabbix API
+- If no eventId is returned, retry to pick the latest less recent problem via the Zabbix API
+- If no eventId is returned, report that there seems to be no list of active problems to pick from and halt
+
+In such case find/set an event ID manually and retry or wait for newly registered events and retry testing mailGraph.
 
 ## If the Action Log is okay
 To facilitate further troubleshooting, you can:
