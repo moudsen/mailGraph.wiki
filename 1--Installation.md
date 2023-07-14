@@ -24,9 +24,9 @@ The code has been tested with the following software versions:
 - Create the directories
   - `config`
   - `images`
-  - `log`
+  - `log` (will be automatically created if missing)
   - `templates`
-  - `tmp`
+  - `tmp` (will be automatically created if missing)
 - Copy `.htaccess` to the main directory _(if not using Apache make sure your webserver denies http access to /config!)_
 - Copy `mailGraph.php` to the main directory
 - Install SwiftMailer (for mailGraph < v2.12)
