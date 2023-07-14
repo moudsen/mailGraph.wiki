@@ -37,7 +37,7 @@ For this to work you need to configure the `cli_*` settings in config.json!
 
 | Setting | Description |
 | --- | --- |
-| `cli_itemId` | (Mandatory) Reference to the actual Zabbix item ID that must be used for testing the code. |
+| `cli_itemId` | (Obsolete mailGraph v2.10>) Reference to the actual Zabbix item ID that must be used for testing the code. |
 | `cli_eventId` | (Mandatory) Reference to the actual Zabbix event ID that must be used for testing the code. Set to zero to have mailGraph pick a random problem (the latest) from Zabbix. |
 | `cli_recipient` | (Mandatory) Recipient address that will receive this particular test mail. |
 | `cli_baseURL` | (Mandatory) Reference to the web address where MailGraph is installed. |
