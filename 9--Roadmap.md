@@ -2,7 +2,7 @@
 | :---: | :---: |
 | v2.xx | (Semi)Automatic updates of mailGraph (starting with code but at a later moment also for Zabbix related code via the Zabbix API). |
 | v2.2x | Automatic setup and installation. |
-| v2.1x | Refactoring for deprecated or removed functions in Zabbix specifically targeting Zabbix 6.4. |
+| v2.1x | **DONE** Refactoring for deprecated or removed functions in Zabbix specifically targeting Zabbix 6.4. |
 | v2.xx | Removing the "Graph get" function into a standalone PHP script. This will a) disassociate the function from the main code and b) prepare for | v1.3x | Adding images auto-clean/delete, Log retention and several easy TWIG macro references to certain Zabbix areas |
 
 # Pending with Zabbix
