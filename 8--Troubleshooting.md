@@ -6,9 +6,7 @@ In general if something goes wrong (no output), use the following sequence to id
 ## If the Action Log shows "failed"
 The easiest way to test what is happening is to go to `Administration` => `Media types` and hit the `Test` link at the right hand side for MailGraph.
 - Replace relevant macros with information and hit TEST (assuming you did configure `baseURL` and `URL` before):
-  - `{EVENT.ID}`: zero or the id located with the above instructions
-  - `{EVENT.DURATION}`: zero
-  - `{ITEM.ID}`: zero
+  - `{EVENT.ID}`: zero (or the id located with the above instructions to troubleshoot a specific event)
   - `{ALERT.SENDTO}`: mail address
 - The last line in the result or the log provided at the bottom will tell you what the actual problem is (most likely an access or connectivity issue)
 - Fix accordingly and retry until success.
@@ -41,7 +39,7 @@ For this to work you need to configure the `cli_*` settings in config.json!
 | `cli_eventId` | (Mandatory) Reference to the actual Zabbix event ID that must be used for testing the code. Set to zero to have mailGraph pick a random problem (the latest) from Zabbix. |
 | `cli_recipient` | (Mandatory) Recipient address that will receive this particular test mail. |
 | `cli_baseURL` | (Mandatory) Reference to the web address where MailGraph is installed. |
-| `cli_duration` | (Mandatory) Fake Zabbix duration (in minutes) of the event. Set to zero if unknown. |
+| `cli_duration` | Fake Zabbix duration (in minutes) of the event. Set to zero or remove if unknown or irrelevant. |
 | `cli_subject` | To specify the subject of the e-mail message (this may contain TWIG elements). Note that opposite to regular usage in Zabbix, Zabbix macros of values are not evaluated! |
 | `cli_period` | Must be a valid Zabbix period (like "1d", "1w" or "48h") that will be applied to the graph. Default is "48h" when not specified. |
 | `cli_period_header` | Is the header displayed above the graph. For example "Last 48 hours". Defaults to 'period' when not specified. |
