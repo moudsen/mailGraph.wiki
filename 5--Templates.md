@@ -53,9 +53,27 @@ Values available from MailGraph:
 | `{{ GRAPHS_H_LINK }}` | URL to the Zabbix SCREEN of the Host from which the images were taken. |
 | `{{ GRAPHS_H_HEADER }}` | The Zabbix SCREEN name. ||
 | `{{ GRAPHS_H_PERIODHEADER }}` | Header to display representing the time period (defaults to `period` in `config.json` or to the `mailGraph.screenPeriod` Tag of the Host). |
+| `{{ <ACKNOWLEDGES> }}` | (Array) Contains an array of changes and messages when acknowledging an event. Please refer to the bottom of this page for more detailed information. |
 | `{{ LOG_HTML }}` | Script log in HTML format |
 | `{{ LOG_PLAIN }}` | Script log in PLAIN text format |
 
 You can define _CUSTOM_ information that is passed from Zabbix by introducing a Macro in Zabbix in the MailGraph Media type of which the name starts with 'info'. Each `infoXXX` will be made available for use in the template as `{{ infoXXX }}` with exactly the same name and will be HTML-escaped automatically. 
 
 This allows you to add _any_ other information you want to pass from Zabbix straight into the template ...
+
+## ACKNOWLEDGES array detail ##
+The following fields are available for each ACKNOWLEDGES record:
+
+| Field name (for use in TWIG) | Additional information (and generated fields) |
+| :--- | :--- |
+| acknowledgeid | Acknowledgement ID |
+| userid | User ID. |
+| eventid | Source Event ID. |
+| clock | Unix time when the updated was posted. Use "_clock" for a date/time formatted string. |
+| message | Actual message included in the post. |
+| action | Bitmask representing the actual changes performed. Use "_actions" for a formatted string. |
+| old_severity | Original severity level. Use "_old_severity" for a formatted string. |
+| new_severity | New severity level. Use "_new_severity" for a formatted string. |
+| username | Username of the person that has posted the update. |
+| name | First name of this person. |
+| surname | Last name of this person. |
