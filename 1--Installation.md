@@ -11,11 +11,11 @@ This code has been tested with Zabbix 5 on Linux with a local Postfix. Not sure 
 
 The code has been tested with the following software versions:
 - Zabbix 5.4.x, Zabbix 6.0.x LTS, Zabbix 6.4.x
-- PHP v7.4.6, PHP v8.2.7
-- Swiftmailer v6.2.5. v6.2.6 **_(mailGraph v1 up till v2.11)_**
-- PHPMailer 6.8.0 **_(from mailGraph v2.12 onwards)_**
-- Twig v3.3.0
-- Curl 7.61.1
+- PHP v7.4.6 _(please migrate to PHP 8)_, PHP v8.2.7
+- Swiftmailer v6.2.5. v6.2.6 **_(mailGraph v1 up till v2.11)_** (no longer verified for me for mailGraph v2.11 and later versions)
+- PHPMailer 6.8.0+ **_(from mailGraph v2.12 onwards)_**
+- Twig v3.3.0+
+- Curl 7.61.1+
 
 # Prepare the installation
 - Download or clone this repository
@@ -23,10 +23,12 @@ The code has been tested with the following software versions:
 - Change working directory to this new/existing directory
 - Create the directories
   - `config`
-  - `images`
+  - `images` (will be automatically created if missing)
   - `log` (will be automatically created if missing)
   - `templates`
   - `tmp` (will be automatically created if missing)
+- Make sure the directories contain the right access rights for the web server (read/write for `images`, `log` and `tmp`)
+  - MailGraph will throw an error from the Zabbix GUI if not set correctly and will stop processing
 - Copy `.htaccess` to the main directory _(if not using Apache make sure your webserver denies http access to /config!)_
 - Copy `mailGraph.php` to the main directory
 - Install SwiftMailer (for mailGraph < v2.12)
