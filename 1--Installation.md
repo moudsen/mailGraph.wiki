@@ -43,3 +43,15 @@ The code has been tested with the following software versions:
 - Copy `templates/html.template` and `templates/plain.template` to your `/templates` directory
 - Ensure that the directories and contents is readable to the web server user, for example: `chown -R apache.apache *`.
 - Copy `mailGraph.xml` to a location where you can upload the Media Type definition to Zabbix (we will load into / configure in Zabbix in the next steps under [[2- Configuration]])
+
+# SwiftMailer
+
+If you have switched to "phpmailer" the SwiftMailer package can be removed from your mailGraph installation:
+
+`composer remove swiftmailer/swiftmailer`
+
+# Composer
+
+Please perform updates on composer on a regular basis:
+
+`composer update`
