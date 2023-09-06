@@ -7,15 +7,15 @@ This code has been tested with Zabbix 5 on Linux with a local Postfix. Not sure 
 - That you have Composer, CURL and PHP installed
 - You are familiar with "composer"
 - You know how to configure and secure a webserver/virtual host (Apache, NGINX, etc.)
-- That you are familiar with Zabbix 5.x (specifically for setting up "Actions")
+- That you are familiar with Zabbix (specifically for setting up "Actions")
 
 The code has been tested with the following software versions:
 - Zabbix 5.4.x, Zabbix 6.0.x LTS, Zabbix 6.4.x
 - PHP v7.4.6 _(please migrate to PHP 8)_, PHP v8.2.7
-- Swiftmailer v6.2.5. v6.2.6 **_(mailGraph v1 up till v2.11)_** (no longer verified for me for mailGraph v2.11 and later versions)
-- PHPMailer 6.8.0+ **_(from mailGraph v2.12 onwards)_**
-- Twig v3.3.0+
-- Curl 7.61.1+
+- Swiftmailer v6.2.5. v6.2.6 **_(mailGraph v1 up till v2.11)_** (no longer verified by me for mailGraph v2.11 and later versions)
+- PHPMailer 6.8.0+ **_(verified with mailGraph v2.12 onwards)_**
+- Twig v3.3.0+ **_(verified with mailGraph v2.12 onwards)_**
+- Curl 7.61.1+ **_(verified with mailGraph v2.x onwards)_** (called from PHP-Curl)
 
 # Prepare the installation
 - Download or clone this repository
