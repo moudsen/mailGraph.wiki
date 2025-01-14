@@ -11,7 +11,7 @@
 | `php config.php config.json replace 'key_name' 'new_value'` | Change any option (note the usage of the single quotes!) |
 | `php config.php add 'key_name' 'new_value'` | Add options with  (note the usage of the single quotes!) |
 
-# Configurable options in config.json
+# Configurable options in config.json (v2.18)
 | Options | Description |
 | :--- | :--- |
 | `script_baseurl` | Should point to the URL of your directory where MailGraph is installed (ie. "https://mydomain.com/"). Note the ending '/'! |
@@ -22,8 +22,8 @@
 | `period_header` | Is the header displayed above the graph. For example "Last 48 hours". Defaults to 'period' when not specified. |
 | `graph_match` | Is the matching method while searching for graphs ('Exact','Other'). |
 | `smtp_server` and `smtp_port` | To define the SMTP server and port to be used. |
-| `smtp_transport` | To define the SMTP transport methode ('none','tls','ssl'; defaults to 'none'). _Obsolete per v2.11 while SwiftMailer has been replaced with PHPMailer (with AutoTLS enabled)._ |
-|  `smtp_strict` | Is TLS certificate checking strict? ('yes','no'; defaults to 'yes'). |
+| `smtp_security` | To define the SMTP transport methode ('none','starttls','smtps'; defaults to 'none'). |
+| `smtp_strict` | Is TLS certificate checking strict? ('yes','no'; defaults to 'yes'). |
 | `smtp_username` and `smtp_password` | To define the username and password used for accessing the SMTP server. |
 | `smtp_from_address` | To define the sender e-mail address from mailGraph. If not set the default user e-mail address as configured for the mailer system will be used. If not set `mail_from` will be used (this allows for backward compatibility when using `mail_from` with mailGraph<v2.14. |
 | `smtp_from_name` | To define the sender identification name. If not set the default "mailGraph" will be used. |
