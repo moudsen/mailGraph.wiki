@@ -4,7 +4,7 @@ The suggested installation path of the script, config and templates is on the sa
 This code has been tested with Zabbix 6 (LTS and 6.4) on Linux with a local Postfix. Not sure if it can/will run in any Zabbix versions under 6 or on other environments as I have no facilities nor time available to test on any lower versions or other platforms. Do note that the coding provisioned is as agnostic to the platform as possible.
 
 # I'm assuming
-- That you have Composer, CURL and PHP installed
+- That you have Composer, CURL and PHP installed (including php-curl)
 - You are familiar with "composer"
 - You know how to configure and secure a webserver/virtual host (Apache, NGINX, etc.)
 - That you are familiar with Zabbix (specifically for setting up "Actions")
