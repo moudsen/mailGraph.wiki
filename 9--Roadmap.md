@@ -1,6 +1,6 @@
 | Version | Enhancements |
 | :---: | :---: |
-| v3.0x | Verification of mailGraph in Zabbix 7.0 LTS and Zabbix 7.2. |
+| v3.0x | Verification of mailGraph in Zabbix 7.0 LTS and Zabbix 7.2. _(released in v2.20)_ |
 | v3.xx | Installation assistance wizard (CLI based). |
 | v3.xx | (Semi)Automatic updates of mailGraph, considering Composer approach. |
 | v3.xx | Refactoring of code to allow for code re-usage from a functional perspective. |
