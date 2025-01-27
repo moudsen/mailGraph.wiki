@@ -11,7 +11,7 @@
 | `php config.php config.json replace 'key_name' 'new_value'` | Change any option (note the usage of the single quotes!) |
 | `php config.php add 'key_name' 'new_value'` | Add options with  (note the usage of the single quotes!) |
 
-# Configurable options in config.json (v2.18)
+# Configurable options in config.json (v2.20)
 | Options | Description |
 | :--- | :--- |
 | `script_baseurl` | Should point to the URL of your directory where MailGraph is installed (ie. "https://mydomain.com/"). Note the ending '/'! |
