@@ -1,3 +1,5 @@
+![](https://github.com/moudsen/mailGraph/blob/main/images/mailGraph-small.png)
+
 ## mailGraph
 _Current version: v2.17_
 
