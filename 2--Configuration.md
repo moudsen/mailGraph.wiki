@@ -11,13 +11,16 @@
 | `php config.php config.json replace 'key_name' 'new_value'` | Change any option (note the usage of the single quotes!) |
 | `php config.php add 'key_name' 'new_value'` | Add options with  (note the usage of the single quotes!) |
 
+_Please note that for using the API token method (available in Zabbix 7.0 onwards) to login to Zabbix you need to add the "zabbix_api_token" element to config.json. After defining a token, the "zabbix_api_user" and "zabbix_api_pwd" are not used/ignored._
+_For mailGraph to pick up the actual grahps from Zabbix, the "zabbix_user" and "zabbix_user_pwd" are still required as this section in the Zabbix library does not support the use of an API token (yet?)._
+
 # Configurable options in config.json (v2.20)
 | Options | Description |
 | :--- | :--- |
 | `script_baseurl` | Should point to the URL of your directory where MailGraph is installed (ie. "https://mydomain.com/"). Note the ending '/'! |
-| `zabbix_user` and `zabbix_user_pwd` | Must be a Zabbix SuperAdmin user/password you need to have/create to login to Zabbix (this is for grabbing the images via the regular Zabbix routines). |
-| `zabbix_user_api` and `zabbix_user_pwd` | Must also be a Zabbix SuperAdmin user/password you need to have/create to login to the Zabbix API (this is for grabbing the information of the event via the Zabbix API). _When ommitted zabbix_user and zabbix_user_pwd will be used._ |
-| `zabbix_api_token` | Zabbix 7 and onwards now support API bearer token login. If configured, `zabbix_user` and `zabbix_password` are ignored. |
+| `zabbix_user` and `zabbix_user_pwd` | Required for fetching the Zabbix graphs. Must be a Zabbix SuperAdmin user/password you need to have/create to login to Zabbix. |
+| `zabbix_api_user` and `zabbix_api_pwd` | Required to login into Zabbix API to grab the actual information of an event and related records. Must also be a Zabbix SuperAdmin user/password. _When ommitted zabbix_user and zabbix_user_pwd will be used._ |
+| `zabbix_api_token` | Zabbix 7 and onwards now support API bearer token login. If configured, `zabbix_api_user` and `zabbix_api_pwd` are ignored. |
 | `mail_from` | Must be a valid e-mail address which represents the 'from' address in the mails that are sent (ie. "zabbix.mailgraph.noreply@domain.com") that is acceptable by your mail server. Note: replaced by `smtp_from_address` but remains in place for backward compatibility. If `smtp_from_address` is defined `mail_from` will be ignored. |
 | `period` | Must be a valid Zabbix period (like "1d", "1w" or "48h") that will be applied to the graph. Default is "48h" when not specified. |
 | `period_header` | Is the header displayed above the graph. For example "Last 48 hours". Defaults to 'period' when not specified. |
