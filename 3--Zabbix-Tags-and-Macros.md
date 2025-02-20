@@ -17,6 +17,7 @@ To configure this each Zabbix Trigger can have it's own specific settings which 
 | `mailGraph.screen` | To specificy a Screen ID from which all graphs will be embedded in the e-mail. |
 | `mailGraph.screenPeriod` | To specify the period of all the graphs of the Screen. Defaults to `mailGraph.period` or the first period in `mailGraph.periods`. |
 | `mailGraph.screenPeriodHeader` | To specify the period header for the section in which all the graphs of the Screen will be displayed. Defaults to `mailGraph.period_header` or the first header in `mailGraph.periods_headers`. |
+| `mailGraph.valueTruncate` | To specify if specific truncing for this Trigger is required for ITEM values (ITEM_LASTVALUE and ITEM_PREVIOUSVALUE). Overrides the global "item_value_truncate" in the configuration file. Set to zero to disable truncing. |
 
 ## Host Tags
 | Tag | Description |
