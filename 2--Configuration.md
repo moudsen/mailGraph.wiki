@@ -25,6 +25,7 @@ _For mailGraph to pick up the actual grahps from Zabbix, the "zabbix_user" and "
 | `period` | Must be a valid Zabbix period (like "1d", "1w" or "48h") that will be applied to the graph. Default is "48h" when not specified. |
 | `period_header` | Is the header displayed above the graph. For example "Last 48 hours". Defaults to 'period' when not specified. |
 | `graph_match` | Is the matching method while searching for graphs ('Exact','Other'). |
+| `item_value_truncate` | Enables or disables ITEM value truncing (set to zero to disable). Refer to Tags for configuration for specific Triggers only. |
 | `smtp_server` and `smtp_port` | To define the SMTP server and port to be used. |
 | `smtp_security` | To define the SMTP transport methode ('none','starttls','smtps'; defaults to 'none'). |
 | `smtp_strict` | Is TLS certificate checking strict? ('yes','no'; defaults to 'yes'). |
