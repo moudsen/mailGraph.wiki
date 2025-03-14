@@ -40,7 +40,7 @@ SetEnvIf Authorization "(.*)" HTTP_AUTHORIZATION=$1# Using config.php
 _Please note that for using the API token method (available in Zabbix 7.0 onwards) to login to Zabbix you need to add the "zabbix_api_token" element to config.json. After defining a token, the "zabbix_api_user" and "zabbix_api_pwd" are not used/ignored._
 _For mailGraph to pick up the actual grahps from Zabbix, the "zabbix_user" and "zabbix_user_pwd" are still required as this section in the Zabbix library does not support the use of an API token (yet?)._
 
-# Configurable options in config.json (v2.20)
+# Configurable options in config.json (v2.21)
 | Options | Description |
 | :--- | :--- |
 | `script_baseurl` | Should point to the URL of your directory where MailGraph is installed (ie. "https://mydomain.com/"). Note the ending '/'! |
