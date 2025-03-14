@@ -1,7 +1,14 @@
-# Apache
+# Zabbix API bearer token
+## Apache
 - Please make sure the following is configured in your Apache configuration (by default included in php.conf or similar in case of FPM):
   * `SetEnvIf Authorization "(.*)" HTTP_AUTHORIZATION=$1`
-- When this setting is missing in Apache, the `zabbix_api_token` method will fail as the bearer token is not passed into Apache/PHP:
+## NGINX
+- Please make aure the following is configured in you NGÏNX configuration:
+  * `proxy_set_header  Authorization $http_authorization;`
+  *  `proxy_pass_header Authorization;`
+
+## Zabbix API token issue demonstration
+- When this setting is missing in Apache or NGINX, the `zabbix_api_token` method will fail as the bearer token is not passed into Zabbix:
   * `2025-03-10 01:47:42 : > Adding API bearer token`
   * `2025-03-10 01:47:42 : > Cleared AUTH information`
   * `2025-03-10 01:47:42 : > Received 101 bytes`
@@ -15,6 +22,8 @@
   * ` },`
   * ` "id": 2`
   * `}`
+
+Detailed information on this behaviour available at https://support.zabbix.com/si/jira.issueviews:issue-html/ZBX-22952/ZBX-22952.html
 
 # MailGraph
 - Goto your /config directory you've created in the Installation step.
