@@ -1,10 +1,27 @@
+# Apache
+- Please make sure the following is configured in your Apache configuration (by default included in php.conf or similar in case of FPM):
+  * `SetEnvIf Authorization "(.*)" HTTP_AUTHORIZATION=$1`
+- When this setting is missing in Apache, the `zabbix_api_token` method will fail as the bearer token is not passed into Apache/PHP:
+  * `2025-03-10 01:47:42 : > Adding API bearer token`
+  * `2025-03-10 01:47:42 : > Cleared AUTH information`
+  * `2025-03-10 01:47:42 : > Received 101 bytes`
+  * `2025-03-10 01:47:42 : > Event data`
+  * `{`
+  * ` "jsonrpc": 2,`
+  * ` "error": {`
+  * `     "code": -32602,`
+  * `     "message": "Invalid params.",`
+  * `     "data": "Not authorized."`
+  * ` },`
+  * ` "id": 2`
+  * `}`
+
 # MailGraph
 - Goto your /config directory you've created in the Installation step.
 - Two ways to configure the config.json file:
   * with **config.php** or
   * with your favorite text editor (note that you must have knowledge of JSON format to use this option! You can validate your code by executing the LIST command with config.php as per below)
-
-# Using config.php
+SetEnvIf Authorization "(.*)" HTTP_AUTHORIZATION=$1# Using config.php
 | Command | Description |
 | :--- | :--- |
 | `php config.php config.json list` | List the configured options |
